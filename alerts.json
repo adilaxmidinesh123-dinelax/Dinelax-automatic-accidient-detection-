@@ -1,0 +1,3284 @@
+[
+    {
+        "id": "ALERT-6988a6a4c978a",
+        "accident_id": "ACC-20260208-160716-6988a6a4bc0af",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:37:16\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4468833,83.6608487\nMap: https:\/\/www.google.com\/maps?q=18.4468833%2C83.6608487\nWeather: Cloudy, 28\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:16",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6a4c9f5a",
+        "accident_id": "ACC-20260208-160716-6988a6a4bc0af",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:37:16\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4468833%2C83.6608487\nWeather: Cloudy, 28\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:16",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6a4ed5ca",
+        "accident_id": "ACC-20260208-160716-6988a6a4ed1e2",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:37:16\nLocation: Residential District, Block B\nCoordinates: 18.4495658,83.6614771\nMap: https:\/\/www.google.com\/maps?q=18.4495658%2C83.6614771\nWeather: Foggy, 30\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:16",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6a4ed9b2",
+        "accident_id": "ACC-20260208-160716-6988a6a4ed1e2",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:37:16\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4495658%2C83.6614771\nWeather: Foggy, 30\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:16",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6b8658da",
+        "accident_id": "ACC-20260208-160736-6988a6b861bea",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:37:36\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4468878,83.6642565\nMap: https:\/\/www.google.com\/maps?q=18.4468878%2C83.6642565\nWeather: Cloudy, 28\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6b8695ca",
+        "accident_id": "ACC-20260208-160736-6988a6b861bea",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:37:36\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4468878%2C83.6642565\nWeather: Cloudy, 28\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6c115a28",
+        "accident_id": "ACC-20260208-160745-6988a6c111d38",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:37:45\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4497381,83.6590219\nMap: https:\/\/www.google.com\/maps?q=18.4497381%2C83.6590219\nWeather: Cloudy, 30\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:45",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6c119718",
+        "accident_id": "ACC-20260208-160745-6988a6c111d38",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:37:45\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4497381%2C83.6590219\nWeather: Cloudy, 30\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:07:45",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6ff1d35e",
+        "accident_id": "ACC-20260208-160847-6988a6ff1966e",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:38:47\nLocation: Main Highway, Sector 5\nCoordinates: 18.4532472,83.6605272\nMap: https:\/\/www.google.com\/maps?q=18.4532472%2C83.6605272\nWeather: Foggy, 34\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:08:47",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6ff1d746",
+        "accident_id": "ACC-20260208-160847-6988a6ff1966e",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:38:47\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4532472%2C83.6605272\nWeather: Foggy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:08:47",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a6ff1db2e",
+        "accident_id": "ACC-20260208-160847-6988a6ff1966e",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:38:47\nLocation: Main Highway, Sector 5\nCoordinates: 18.4532472,83.6605272\nMap: https:\/\/www.google.com\/maps?q=18.4532472%2C83.6605272\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:08:47",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a73ae5a28",
+        "accident_id": "ACC-20260208-160946-6988a73ae5640",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:39:46\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4501165,83.6639513\nMap: https:\/\/www.google.com\/maps?q=18.4501165%2C83.6639513\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:09:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a73ae5e10",
+        "accident_id": "ACC-20260208-160946-6988a73ae5640",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:39:46\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4501165%2C83.6639513\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:09:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a73ae61f8",
+        "accident_id": "ACC-20260208-160946-6988a73ae5640",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:39:46\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4501165,83.6639513\nMap: https:\/\/www.google.com\/maps?q=18.4501165%2C83.6639513\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:09:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a75da2bcb",
+        "accident_id": "ACC-20260208-161021-6988a75da27e2",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:40:21\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4471076,83.6590642\nMap: https:\/\/www.google.com\/maps?q=18.4471076%2C83.6590642\nWeather: Rainy, 24\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:10:21",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a75da2fb3",
+        "accident_id": "ACC-20260208-161021-6988a75da27e2",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:40:21\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4471076%2C83.6590642\nWeather: Rainy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:10:21",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a75da339b",
+        "accident_id": "ACC-20260208-161021-6988a75da27e2",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:40:21\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4471076,83.6590642\nMap: https:\/\/www.google.com\/maps?q=18.4471076%2C83.6590642\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:10:21",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a7b2e7110",
+        "accident_id": "ACC-20260208-161146-6988a7b2e6d28",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:41:46\nLocation: Downtown Crossing\nCoordinates: 18.4540059,83.6678157\nMap: https:\/\/www.google.com\/maps?q=18.4540059%2C83.6678157\nWeather: Clear, 25\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:11:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a7b2e74f8",
+        "accident_id": "ACC-20260208-161146-6988a7b2e6d28",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:41:46\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4540059%2C83.6678157\nWeather: Clear, 25\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:11:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a80d7588d",
+        "accident_id": "ACC-20260208-161317-6988a80d71b9c",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:43:17\nLocation: Downtown Crossing\nCoordinates: 18.4536749,83.6643395\nMap: https:\/\/www.google.com\/maps?q=18.4536749%2C83.6643395\nWeather: Cloudy, 34\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:13:17",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a80d7957d",
+        "accident_id": "ACC-20260208-161317-6988a80d71b9c",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:43:17\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4536749%2C83.6643395\nWeather: Cloudy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:13:17",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a864779a8",
+        "accident_id": "ACC-20260208-161444-6988a86473cb8",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:44:44\nLocation: Main Highway, Sector 5\nCoordinates: 18.4500868,83.6642099\nMap: https:\/\/www.google.com\/maps?q=18.4500868%2C83.6642099\nWeather: Foggy, 34\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:14:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a8647b698",
+        "accident_id": "ACC-20260208-161444-6988a86473cb8",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:44:44\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4500868%2C83.6642099\nWeather: Foggy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:14:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a8a07f03e",
+        "accident_id": "ACC-20260208-161544-6988a8a07ec56",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:45:44\nLocation: Main Highway, Sector 5\nCoordinates: 18.4489904,83.6647179\nMap: https:\/\/www.google.com\/maps?q=18.4489904%2C83.6647179\nWeather: Cloudy, 26\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:15:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a8a07f426",
+        "accident_id": "ACC-20260208-161544-6988a8a07ec56",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:45:44\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4489904%2C83.6647179\nWeather: Cloudy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:15:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a8a07f80e",
+        "accident_id": "ACC-20260208-161544-6988a8a07ec56",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:45:44\nLocation: Main Highway, Sector 5\nCoordinates: 18.4489904,83.6647179\nMap: https:\/\/www.google.com\/maps?q=18.4489904%2C83.6647179\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:15:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a8dc7fab7",
+        "accident_id": "ACC-20260208-161644-6988a8dc7f6cf",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:46:44\nLocation: Main Highway, Sector 5\nCoordinates: 18.4480031,83.6664404\nMap: https:\/\/www.google.com\/maps?q=18.4480031%2C83.6664404\nWeather: Windy, 28\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:16:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a8dc7fe9f",
+        "accident_id": "ACC-20260208-161644-6988a8dc7f6cf",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:46:44\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4480031%2C83.6664404\nWeather: Windy, 28\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:16:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a8dc80287",
+        "accident_id": "ACC-20260208-161644-6988a8dc7f6cf",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:46:44\nLocation: Main Highway, Sector 5\nCoordinates: 18.4480031,83.6664404\nMap: https:\/\/www.google.com\/maps?q=18.4480031%2C83.6664404\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:16:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a95476188",
+        "accident_id": "ACC-20260208-161844-6988a95472498",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:48:44\nLocation: Downtown Crossing\nCoordinates: 18.4525829,83.6675738\nMap: https:\/\/www.google.com\/maps?q=18.4525829%2C83.6675738\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:18:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a95479e78",
+        "accident_id": "ACC-20260208-161844-6988a95472498",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:48:44\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4525829%2C83.6675738\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:18:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9a18c64a",
+        "accident_id": "ACC-20260208-162001-6988a9a18c262",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:50:01\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4464224,83.6640600\nMap: https:\/\/www.google.com\/maps?q=18.4464224%2C83.6640600\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:01",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9a18ca32",
+        "accident_id": "ACC-20260208-162001-6988a9a18c262",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:50:01\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4464224%2C83.6640600\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:01",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9a58dab7",
+        "accident_id": "ACC-20260208-162005-6988a9a58a7ee",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:50:05\nLocation: Main Highway, Sector 5\nCoordinates: 18.4470508,83.6622530\nMap: https:\/\/www.google.com\/maps?q=18.4470508%2C83.6622530\nWeather: Foggy, 29\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9a58de9f",
+        "accident_id": "ACC-20260208-162005-6988a9a58a7ee",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:50:05\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4470508%2C83.6622530\nWeather: Foggy, 29\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9a78e6e2",
+        "accident_id": "ACC-20260208-162007-6988a9a78e2fa",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:50:07\nLocation: Main Highway, Sector 5\nCoordinates: 18.4469049,83.6617832\nMap: https:\/\/www.google.com\/maps?q=18.4469049%2C83.6617832\nWeather: Foggy, 32\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:07",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9a78eaca",
+        "accident_id": "ACC-20260208-162007-6988a9a78e2fa",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:50:07\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4469049%2C83.6617832\nWeather: Foggy, 32\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:07",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9a78eeb2",
+        "accident_id": "ACC-20260208-162007-6988a9a78e2fa",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:50:07\nLocation: Main Highway, Sector 5\nCoordinates: 18.4469049,83.6617832\nMap: https:\/\/www.google.com\/maps?q=18.4469049%2C83.6617832\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:07",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9cc958a0",
+        "accident_id": "ACC-20260208-162044-6988a9cc950d0",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:50:44\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4535176,83.6628032\nMap: https:\/\/www.google.com\/maps?q=18.4535176%2C83.6628032\nWeather: Windy, 26\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9cc95c88",
+        "accident_id": "ACC-20260208-162044-6988a9cc950d0",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:50:44\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4535176%2C83.6628032\nWeather: Windy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9d88e61c",
+        "accident_id": "ACC-20260208-162056-6988a9d88e234",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:50:56\nLocation: Main Highway, Sector 5\nCoordinates: 18.4532838,83.6677203\nMap: https:\/\/www.google.com\/maps?q=18.4532838%2C83.6677203\nWeather: Clear, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:56",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9d88ea04",
+        "accident_id": "ACC-20260208-162056-6988a9d88e234",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:50:56\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4532838%2C83.6677203\nWeather: Clear, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:20:56",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9e18b556",
+        "accident_id": "ACC-20260208-162105-6988a9e18b16e",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:51:05\nLocation: Downtown Crossing\nCoordinates: 18.4514094,83.6647813\nMap: https:\/\/www.google.com\/maps?q=18.4514094%2C83.6647813\nWeather: Foggy, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9e18b93e",
+        "accident_id": "ACC-20260208-162105-6988a9e18b16e",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:51:05\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4514094%2C83.6647813\nWeather: Foggy, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9f690ff9",
+        "accident_id": "ACC-20260208-162126-6988a9f690c11",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:51:26\nLocation: Residential District, Block B\nCoordinates: 18.4538496,83.6656608\nMap: https:\/\/www.google.com\/maps?q=18.4538496%2C83.6656608\nWeather: Foggy, 23\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:26",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988a9f6913e1",
+        "accident_id": "ACC-20260208-162126-6988a9f690c11",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:51:26\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4538496%2C83.6656608\nWeather: Foggy, 23\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:26",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa0594a04",
+        "accident_id": "ACC-20260208-162141-6988aa059461c",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:51:41\nLocation: Downtown Crossing\nCoordinates: 18.4510265,83.6632117\nMap: https:\/\/www.google.com\/maps?q=18.4510265%2C83.6632117\nWeather: Cloudy, 32\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa05978e4",
+        "accident_id": "ACC-20260208-162141-6988aa059461c",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:51:41\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4510265%2C83.6632117\nWeather: Cloudy, 32\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa0893ef7",
+        "accident_id": "ACC-20260208-162144-6988aa0891bcf",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:51:44\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4519668,83.6676578\nMap: https:\/\/www.google.com\/maps?q=18.4519668%2C83.6676578\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa08942df",
+        "accident_id": "ACC-20260208-162144-6988aa0891bcf",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:51:44\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4519668%2C83.6676578\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:21:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa1da0ae3",
+        "accident_id": "ACC-20260208-162205-6988aa1d9ff2b",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:52:05\nLocation: Residential District, Block B\nCoordinates: 18.4562110,83.6641392\nMap: https:\/\/www.google.com\/maps?q=18.4562110%2C83.6641392\nWeather: Cloudy, 22\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa1da0ecb",
+        "accident_id": "ACC-20260208-162205-6988aa1d9ff2b",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:52:05\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4562110%2C83.6641392\nWeather: Cloudy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa1da12b3",
+        "accident_id": "ACC-20260208-162205-6988aa1d9ff2b",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:52:05\nLocation: Residential District, Block B\nCoordinates: 18.4562110,83.6641392\nMap: https:\/\/www.google.com\/maps?q=18.4562110%2C83.6641392\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa2d4ede3",
+        "accident_id": "ACC-20260208-162221-6988aa2d4e9fb",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:52:21\nLocation: Main Highway, Sector 5\nCoordinates: 18.4522388,83.6639228\nMap: https:\/\/www.google.com\/maps?q=18.4522388%2C83.6639228\nWeather: Rainy, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:21",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa2d4f1cb",
+        "accident_id": "ACC-20260208-162221-6988aa2d4e9fb",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:52:21\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4522388%2C83.6639228\nWeather: Rainy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:21",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa3b936d4",
+        "accident_id": "ACC-20260208-162235-6988aa3b932ec",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:52:35\nLocation: Bridge Approach Road\nCoordinates: 18.4502479,83.6631846\nMap: https:\/\/www.google.com\/maps?q=18.4502479%2C83.6631846\nWeather: Windy, 26\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa3b93abc",
+        "accident_id": "ACC-20260208-162235-6988aa3b932ec",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:52:35\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4502479%2C83.6631846\nWeather: Windy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa3b93ea4",
+        "accident_id": "ACC-20260208-162235-6988aa3b932ec",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:52:35\nLocation: Bridge Approach Road\nCoordinates: 18.4502479,83.6631846\nMap: https:\/\/www.google.com\/maps?q=18.4502479%2C83.6631846\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:22:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa5c90b6b",
+        "accident_id": "ACC-20260208-162308-6988aa5c90783",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:53:08\nLocation: Residential District, Block B\nCoordinates: 18.4482055,83.6625540\nMap: https:\/\/www.google.com\/maps?q=18.4482055%2C83.6625540\nWeather: Foggy, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:08",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa5c90f53",
+        "accident_id": "ACC-20260208-162308-6988aa5c90783",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:53:08\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4482055%2C83.6625540\nWeather: Foggy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:08",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa5f8fc76",
+        "accident_id": "ACC-20260208-162311-6988aa5f8f88e",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:53:11\nLocation: Residential District, Block B\nCoordinates: 18.4557260,83.6601118\nMap: https:\/\/www.google.com\/maps?q=18.4557260%2C83.6601118\nWeather: Cloudy, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa5f9005e",
+        "accident_id": "ACC-20260208-162311-6988aa5f8f88e",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:53:11\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4557260%2C83.6601118\nWeather: Cloudy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa6390143",
+        "accident_id": "ACC-20260208-162315-6988aa638fd5b",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:53:15\nLocation: Main Highway, Sector 5\nCoordinates: 18.4503446,83.6671861\nMap: https:\/\/www.google.com\/maps?q=18.4503446%2C83.6671861\nWeather: Windy, 34\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:15",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa639052b",
+        "accident_id": "ACC-20260208-162315-6988aa638fd5b",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:53:15\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4503446%2C83.6671861\nWeather: Windy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:15",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa6390913",
+        "accident_id": "ACC-20260208-162315-6988aa638fd5b",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:53:15\nLocation: Main Highway, Sector 5\nCoordinates: 18.4503446,83.6671861\nMap: https:\/\/www.google.com\/maps?q=18.4503446%2C83.6671861\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:15",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa6b8fb3d",
+        "accident_id": "ACC-20260208-162323-6988aa6b8f754",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:53:23\nLocation: Residential District, Block B\nCoordinates: 18.4539264,83.6685633\nMap: https:\/\/www.google.com\/maps?q=18.4539264%2C83.6685633\nWeather: Clear, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:23",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa6b9030d",
+        "accident_id": "ACC-20260208-162323-6988aa6b8f754",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:53:23\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4539264%2C83.6685633\nWeather: Clear, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:23",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa8e0a64f",
+        "accident_id": "ACC-20260208-162358-6988aa8e0a267",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:53:58\nLocation: Bridge Approach Road\nCoordinates: 18.4496189,83.6644201\nMap: https:\/\/www.google.com\/maps?q=18.4496189%2C83.6644201\nWeather: Foggy, 27\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:58",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa8e0aa37",
+        "accident_id": "ACC-20260208-162358-6988aa8e0a267",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:53:58\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4496189%2C83.6644201\nWeather: Foggy, 27\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:23:58",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa9409fd6",
+        "accident_id": "ACC-20260208-162404-6988aa9409bee",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:54:04\nLocation: Bridge Approach Road\nCoordinates: 18.4488484,83.6651604\nMap: https:\/\/www.google.com\/maps?q=18.4488484%2C83.6651604\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:04",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa940a3be",
+        "accident_id": "ACC-20260208-162404-6988aa9409bee",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:54:04\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4488484%2C83.6651604\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:04",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa9cb0dbf",
+        "accident_id": "ACC-20260208-162412-6988aa9cb09d7",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:54:12\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4478753,83.6681427\nMap: https:\/\/www.google.com\/maps?q=18.4478753%2C83.6681427\nWeather: Foggy, 28\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:12",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa9cb11a7",
+        "accident_id": "ACC-20260208-162412-6988aa9cb09d7",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:54:12\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4478753%2C83.6681427\nWeather: Foggy, 28\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:12",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aa9cb158f",
+        "accident_id": "ACC-20260208-162412-6988aa9cb09d7",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:54:12\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4478753,83.6681427\nMap: https:\/\/www.google.com\/maps?q=18.4478753%2C83.6681427\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:12",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aaa48fc41",
+        "accident_id": "ACC-20260208-162420-6988aaa48f859",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:54:20\nLocation: Downtown Crossing\nCoordinates: 18.4549029,83.6646852\nMap: https:\/\/www.google.com\/maps?q=18.4549029%2C83.6646852\nWeather: Windy, 34\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:20",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aaa490029",
+        "accident_id": "ACC-20260208-162420-6988aaa48f859",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:54:20\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4549029%2C83.6646852\nWeather: Windy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:20",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aab210c1c",
+        "accident_id": "ACC-20260208-162434-6988aab210834",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:54:34\nLocation: Bridge Approach Road\nCoordinates: 18.4522670,83.6664095\nMap: https:\/\/www.google.com\/maps?q=18.4522670%2C83.6664095\nWeather: Clear, 29\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:34",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aab211004",
+        "accident_id": "ACC-20260208-162434-6988aab210834",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:54:34\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4522670%2C83.6664095\nWeather: Clear, 29\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:34",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aabc90586",
+        "accident_id": "ACC-20260208-162444-6988aabc8ea2d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:54:44\nLocation: Downtown Crossing\nCoordinates: 18.4508984,83.6605190\nMap: https:\/\/www.google.com\/maps?q=18.4508984%2C83.6605190\nWeather: Windy, 28\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aabc9096e",
+        "accident_id": "ACC-20260208-162444-6988aabc8ea2d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:54:44\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4508984%2C83.6605190\nWeather: Windy, 28\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aac10965c",
+        "accident_id": "ACC-20260208-162449-6988aac109274",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:54:49\nLocation: Main Highway, Sector 5\nCoordinates: 18.4499712,83.6673257\nMap: https:\/\/www.google.com\/maps?q=18.4499712%2C83.6673257\nWeather: Foggy, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:49",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aac109a44",
+        "accident_id": "ACC-20260208-162449-6988aac109274",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:54:49\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4499712%2C83.6673257\nWeather: Foggy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:24:49",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aace53505",
+        "accident_id": "ACC-20260208-162502-6988aace5311d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:55:02\nLocation: Downtown Crossing\nCoordinates: 18.4553658,83.6670644\nMap: https:\/\/www.google.com\/maps?q=18.4553658%2C83.6670644\nWeather: Windy, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aace538ed",
+        "accident_id": "ACC-20260208-162502-6988aace5311d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:55:02\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4553658%2C83.6670644\nWeather: Windy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aace57b56",
+        "accident_id": "ACC-20260208-162502-6988aace5776e",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:55:02\nLocation: Downtown Crossing\nCoordinates: 18.4466743,83.6679618\nMap: https:\/\/www.google.com\/maps?q=18.4466743%2C83.6679618\nWeather: Cloudy, 23\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aace57f3e",
+        "accident_id": "ACC-20260208-162502-6988aace5776e",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:55:02\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4466743%2C83.6679618\nWeather: Cloudy, 23\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aace58326",
+        "accident_id": "ACC-20260208-162502-6988aace5776e",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:55:02\nLocation: Downtown Crossing\nCoordinates: 18.4466743,83.6679618\nMap: https:\/\/www.google.com\/maps?q=18.4466743%2C83.6679618\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aad18a0bd",
+        "accident_id": "ACC-20260208-162505-6988aad189cd5",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:55:05\nLocation: Downtown Crossing\nCoordinates: 18.4487217,83.6689284\nMap: https:\/\/www.google.com\/maps?q=18.4487217%2C83.6689284\nWeather: Cloudy, 23\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aad18a4a5",
+        "accident_id": "ACC-20260208-162505-6988aad189cd5",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:55:05\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4487217%2C83.6689284\nWeather: Cloudy, 23\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aad9b3aa1",
+        "accident_id": "ACC-20260208-162513-6988aad9b32d0",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:55:13\nLocation: Bridge Approach Road\nCoordinates: 18.4561227,83.6594767\nMap: https:\/\/www.google.com\/maps?q=18.4561227%2C83.6594767\nWeather: Windy, 22\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aad9b3e89",
+        "accident_id": "ACC-20260208-162513-6988aad9b32d0",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:55:13\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4561227%2C83.6594767\nWeather: Windy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aad9b4271",
+        "accident_id": "ACC-20260208-162513-6988aad9b32d0",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:55:13\nLocation: Bridge Approach Road\nCoordinates: 18.4561227,83.6594767\nMap: https:\/\/www.google.com\/maps?q=18.4561227%2C83.6594767\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aae20ebdd",
+        "accident_id": "ACC-20260208-162522-6988aae20e7f5",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:55:22\nLocation: Bridge Approach Road\nCoordinates: 18.4543858,83.6686091\nMap: https:\/\/www.google.com\/maps?q=18.4543858%2C83.6686091\nWeather: Rainy, 34\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:22",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aae20efc5",
+        "accident_id": "ACC-20260208-162522-6988aae20e7f5",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:55:22\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4543858%2C83.6686091\nWeather: Rainy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:22",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aaf1ebe92",
+        "accident_id": "ACC-20260208-162537-6988aaf1ebaaa",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MEDIUM\nTime: 2026-02-08 20:55:37\nLocation: Main Highway, Sector 5\nCoordinates: 18.4530889,83.6610446\nMap: https:\/\/www.google.com\/maps?q=18.4530889%2C83.6610446\nWeather: Cloudy, 32\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:37",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aaf1ec27b",
+        "accident_id": "ACC-20260208-162537-6988aaf1ebaaa",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MEDIUM\nDetected: 2026-02-08 20:55:37\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4530889%2C83.6610446\nWeather: Cloudy, 32\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:37",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aafe91ffd",
+        "accident_id": "ACC-20260208-162550-6988aafe91c15",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:55:50\nLocation: Main Highway, Sector 5\nCoordinates: 18.4494281,83.6688064\nMap: https:\/\/www.google.com\/maps?q=18.4494281%2C83.6688064\nWeather: Windy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aafe923e5",
+        "accident_id": "ACC-20260208-162550-6988aafe91c15",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:55:50\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4494281%2C83.6688064\nWeather: Windy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab048e6bb",
+        "accident_id": "ACC-20260208-162556-6988ab048e2d3",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:55:56\nLocation: Main Highway, Sector 5\nCoordinates: 18.4553752,83.6645591\nMap: https:\/\/www.google.com\/maps?q=18.4553752%2C83.6645591\nWeather: Rainy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:56",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab048eaa3",
+        "accident_id": "ACC-20260208-162556-6988ab048e2d3",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:55:56\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4553752%2C83.6645591\nWeather: Rainy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:25:56",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab1b0a690",
+        "accident_id": "ACC-20260208-162619-6988ab1b0a2a8",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:19\nLocation: Residential District, Block B\nCoordinates: 18.4478558,83.6650853\nMap: https:\/\/www.google.com\/maps?q=18.4478558%2C83.6650853\nWeather: Windy, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:19",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab1b0aa78",
+        "accident_id": "ACC-20260208-162619-6988ab1b0a2a8",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:19\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4478558%2C83.6650853\nWeather: Windy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:19",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab1c91329",
+        "accident_id": "ACC-20260208-162620-6988ab1c90f41",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:20\nLocation: Downtown Crossing\nCoordinates: 18.4559843,83.6638174\nMap: https:\/\/www.google.com\/maps?q=18.4559843%2C83.6638174\nWeather: Cloudy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:20",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab1c91711",
+        "accident_id": "ACC-20260208-162620-6988ab1c90f41",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:20\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4559843%2C83.6638174\nWeather: Cloudy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:20",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab232c759",
+        "accident_id": "ACC-20260208-162627-6988ab232c371",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:27\nLocation: Downtown Crossing\nCoordinates: 18.4475785,83.6658967\nMap: https:\/\/www.google.com\/maps?q=18.4475785%2C83.6658967\nWeather: Foggy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab232cb42",
+        "accident_id": "ACC-20260208-162627-6988ab232c371",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:27\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4475785%2C83.6658967\nWeather: Foggy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab288fa7f",
+        "accident_id": "ACC-20260208-162632-6988ab288df26",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:32\nLocation: Residential District, Block B\nCoordinates: 18.4464549,83.6650785\nMap: https:\/\/www.google.com\/maps?q=18.4464549%2C83.6650785\nWeather: Cloudy, 30\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:32",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab288fe67",
+        "accident_id": "ACC-20260208-162632-6988ab288df26",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:32\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4464549%2C83.6650785\nWeather: Cloudy, 30\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:32",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab2b8ad09",
+        "accident_id": "ACC-20260208-162635-6988ab2b8a921",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:56:35\nLocation: Bridge Approach Road\nCoordinates: 18.4474104,83.6638071\nMap: https:\/\/www.google.com\/maps?q=18.4474104%2C83.6638071\nWeather: Foggy, 32\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab2b8b0f1",
+        "accident_id": "ACC-20260208-162635-6988ab2b8a921",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:56:35\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4474104%2C83.6638071\nWeather: Foggy, 32\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3013bcb",
+        "accident_id": "ACC-20260208-162640-6988ab30137e3",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:40\nLocation: Residential District, Block B\nCoordinates: 18.4526251,83.6678245\nMap: https:\/\/www.google.com\/maps?q=18.4526251%2C83.6678245\nWeather: Cloudy, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3013fb3",
+        "accident_id": "ACC-20260208-162640-6988ab30137e3",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:40\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4526251%2C83.6678245\nWeather: Cloudy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab318d189",
+        "accident_id": "ACC-20260208-162641-6988ab318cda1",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:41\nLocation: Residential District, Block B\nCoordinates: 18.4467635,83.6682605\nMap: https:\/\/www.google.com\/maps?q=18.4467635%2C83.6682605\nWeather: Windy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab318d571",
+        "accident_id": "ACC-20260208-162641-6988ab318cda1",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:41\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4467635%2C83.6682605\nWeather: Windy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab322c2e3",
+        "accident_id": "ACC-20260208-162642-6988ab322befb",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:42\nLocation: Downtown Crossing\nCoordinates: 18.4474340,83.6665851\nMap: https:\/\/www.google.com\/maps?q=18.4474340%2C83.6665851\nWeather: Clear, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:42",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab322c6cb",
+        "accident_id": "ACC-20260208-162642-6988ab322befb",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:42\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4474340%2C83.6665851\nWeather: Clear, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:42",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3609910",
+        "accident_id": "ACC-20260208-162646-6988ab3609528",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:46\nLocation: Downtown Crossing\nCoordinates: 18.4515835,83.6602171\nMap: https:\/\/www.google.com\/maps?q=18.4515835%2C83.6602171\nWeather: Windy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3609cf8",
+        "accident_id": "ACC-20260208-162646-6988ab3609528",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:46\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4515835%2C83.6602171\nWeather: Windy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3a8db5c",
+        "accident_id": "ACC-20260208-162650-6988ab3a8d774",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:50\nLocation: Main Highway, Sector 5\nCoordinates: 18.4509099,83.6686374\nMap: https:\/\/www.google.com\/maps?q=18.4509099%2C83.6686374\nWeather: Cloudy, 20\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3a8df44",
+        "accident_id": "ACC-20260208-162650-6988ab3a8d774",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:50\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4509099%2C83.6686374\nWeather: Cloudy, 20\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3c0967f",
+        "accident_id": "ACC-20260208-162652-6988ab3c09297",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:56:52\nLocation: Bridge Approach Road\nCoordinates: 18.4500001,83.6649912\nMap: https:\/\/www.google.com\/maps?q=18.4500001%2C83.6649912\nWeather: Clear, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:52",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab3c09a67",
+        "accident_id": "ACC-20260208-162652-6988ab3c09297",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:56:52\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4500001%2C83.6649912\nWeather: Clear, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:26:52",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4650984",
+        "accident_id": "ACC-20260208-162702-6988ab46501b4",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:57:02\nLocation: Main Highway, Sector 5\nCoordinates: 18.4502600,83.6681690\nMap: https:\/\/www.google.com\/maps?q=18.4502600%2C83.6681690\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4650d6c",
+        "accident_id": "ACC-20260208-162702-6988ab46501b4",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:57:02\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4502600%2C83.6681690\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4654805",
+        "accident_id": "ACC-20260208-162702-6988ab465441d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:57:02\nLocation: Bridge Approach Road\nCoordinates: 18.4559653,83.6654496\nMap: https:\/\/www.google.com\/maps?q=18.4559653%2C83.6654496\nWeather: Rainy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4654bed",
+        "accident_id": "ACC-20260208-162702-6988ab465441d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:57:02\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4559653%2C83.6654496\nWeather: Rainy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab465efff",
+        "accident_id": "ACC-20260208-162702-6988ab465e82f",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 20:57:02\nLocation: Downtown Crossing\nCoordinates: 18.4559809,83.6619249\nMap: https:\/\/www.google.com\/maps?q=18.4559809%2C83.6619249\nWeather: Windy, 30\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab465f3e7",
+        "accident_id": "ACC-20260208-162702-6988ab465e82f",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 20:57:02\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4559809%2C83.6619249\nWeather: Windy, 30\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4666149",
+        "accident_id": "ACC-20260208-162702-6988ab4665d61",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:57:02\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4499404,83.6590406\nMap: https:\/\/www.google.com\/maps?q=18.4499404%2C83.6590406\nWeather: Windy, 26\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4666531",
+        "accident_id": "ACC-20260208-162702-6988ab4665d61",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:57:02\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4499404%2C83.6590406\nWeather: Windy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4b09dc1",
+        "accident_id": "ACC-20260208-162707-6988ab4b095f1",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:57:07\nLocation: Bridge Approach Road\nCoordinates: 18.4534008,83.6666856\nMap: https:\/\/www.google.com\/maps?q=18.4534008%2C83.6666856\nWeather: Windy, 32\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:07",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4b0a1a9",
+        "accident_id": "ACC-20260208-162707-6988ab4b095f1",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:57:07\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4534008%2C83.6666856\nWeather: Windy, 32\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:07",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4d4d84b",
+        "accident_id": "ACC-20260208-162709-6988ab4d4d463",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:57:09\nLocation: Downtown Crossing\nCoordinates: 18.4537746,83.6654892\nMap: https:\/\/www.google.com\/maps?q=18.4537746%2C83.6654892\nWeather: Windy, 26\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:09",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab4d4dc34",
+        "accident_id": "ACC-20260208-162709-6988ab4d4d463",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:57:09\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4537746%2C83.6654892\nWeather: Windy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:09",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab588fd68",
+        "accident_id": "ACC-20260208-162720-6988ab588f598",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:57:20\nLocation: Residential District, Block B\nCoordinates: 18.4502679,83.6648321\nMap: https:\/\/www.google.com\/maps?q=18.4502679%2C83.6648321\nWeather: Rainy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:20",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab5890150",
+        "accident_id": "ACC-20260208-162720-6988ab588f598",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:57:20\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4502679%2C83.6648321\nWeather: Rainy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:27:20",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab8d31535",
+        "accident_id": "ACC-20260208-162813-6988ab8d30d65",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:13\nLocation: Residential District, Block B\nCoordinates: 18.4491536,83.6658946\nMap: https:\/\/www.google.com\/maps?q=18.4491536%2C83.6658946\nWeather: Windy, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab8d3191d",
+        "accident_id": "ACC-20260208-162813-6988ab8d30d65",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:13\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4491536%2C83.6658946\nWeather: Windy, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab8f2ee97",
+        "accident_id": "ACC-20260208-162815-6988ab8f2eaaf",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:15\nLocation: Downtown Crossing\nCoordinates: 18.4505629,83.6600317\nMap: https:\/\/www.google.com\/maps?q=18.4505629%2C83.6600317\nWeather: Cloudy, 27\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:15",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab8f2f27f",
+        "accident_id": "ACC-20260208-162815-6988ab8f2eaaf",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:15\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4505629%2C83.6600317\nWeather: Cloudy, 27\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:15",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab9010e51",
+        "accident_id": "ACC-20260208-162816-6988ab9010a69",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:16\nLocation: Bridge Approach Road\nCoordinates: 18.4482635,83.6670539\nMap: https:\/\/www.google.com\/maps?q=18.4482635%2C83.6670539\nWeather: Foggy, 34\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:16",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ab9011239",
+        "accident_id": "ACC-20260208-162816-6988ab9010a69",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:16\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4482635%2C83.6670539\nWeather: Foggy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:16",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aba08fd5a",
+        "accident_id": "ACC-20260208-162832-6988aba08f972",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:32\nLocation: Main Highway, Sector 5\nCoordinates: 18.4496440,83.6618831\nMap: https:\/\/www.google.com\/maps?q=18.4496440%2C83.6618831\nWeather: Windy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:32",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aba090142",
+        "accident_id": "ACC-20260208-162832-6988aba08f972",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:32\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4496440%2C83.6618831\nWeather: Windy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:32",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aba509601",
+        "accident_id": "ACC-20260208-162837-6988aba509218",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:37\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4479231,83.6599188\nMap: https:\/\/www.google.com\/maps?q=18.4479231%2C83.6599188\nWeather: Foggy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:37",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aba5099e9",
+        "accident_id": "ACC-20260208-162837-6988aba509218",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:37\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4479231%2C83.6599188\nWeather: Foggy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:37",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aba763408",
+        "accident_id": "ACC-20260208-162839-6988aba763020",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:39\nLocation: Downtown Crossing\nCoordinates: 18.4559258,83.6615699\nMap: https:\/\/www.google.com\/maps?q=18.4559258%2C83.6615699\nWeather: Clear, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:39",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988aba7637f0",
+        "accident_id": "ACC-20260208-162839-6988aba763020",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:39\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4559258%2C83.6615699\nWeather: Clear, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:39",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abad2d222",
+        "accident_id": "ACC-20260208-162845-6988abad2ca52",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:45\nLocation: Downtown Crossing\nCoordinates: 18.4464183,83.6666258\nMap: https:\/\/www.google.com\/maps?q=18.4464183%2C83.6666258\nWeather: Foggy, 26\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:45",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abad2d60b",
+        "accident_id": "ACC-20260208-162845-6988abad2ca52",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:45\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4464183%2C83.6666258\nWeather: Foggy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:45",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abaedabdc",
+        "accident_id": "ACC-20260208-162846-6988abaeda7f4",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:58:46\nLocation: Downtown Crossing\nCoordinates: 18.4550734,83.6642747\nMap: https:\/\/www.google.com\/maps?q=18.4550734%2C83.6642747\nWeather: Clear, 26\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abaedafc4",
+        "accident_id": "ACC-20260208-162846-6988abaeda7f4",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:58:46\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4550734%2C83.6642747\nWeather: Clear, 26\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abaedb3ac",
+        "accident_id": "ACC-20260208-162846-6988abaeda7f4",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:58:46\nLocation: Downtown Crossing\nCoordinates: 18.4550734,83.6642747\nMap: https:\/\/www.google.com\/maps?q=18.4550734%2C83.6642747\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:46",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abaf8f114",
+        "accident_id": "ACC-20260208-162847-6988abaf8e55c",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:47\nLocation: Downtown Crossing\nCoordinates: 18.4491074,83.6641761\nMap: https:\/\/www.google.com\/maps?q=18.4491074%2C83.6641761\nWeather: Rainy, 34\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:47",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abaf8f4fc",
+        "accident_id": "ACC-20260208-162847-6988abaf8e55c",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:47\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4491074%2C83.6641761\nWeather: Rainy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:47",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abb063223",
+        "accident_id": "ACC-20260208-162848-6988abb062e3b",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:48\nLocation: Downtown Crossing\nCoordinates: 18.4525693,83.6659904\nMap: https:\/\/www.google.com\/maps?q=18.4525693%2C83.6659904\nWeather: Foggy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:48",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abb06360b",
+        "accident_id": "ACC-20260208-162848-6988abb062e3b",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:48\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4525693%2C83.6659904\nWeather: Foggy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:48",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abb963fde",
+        "accident_id": "ACC-20260208-162857-6988abb96380e",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:58:57\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4547687,83.6665992\nMap: https:\/\/www.google.com\/maps?q=18.4547687%2C83.6665992\nWeather: Windy, 23\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:57",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abb9643c6",
+        "accident_id": "ACC-20260208-162857-6988abb96380e",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:58:57\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4547687%2C83.6665992\nWeather: Windy, 23\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:28:57",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abbe8e4ce",
+        "accident_id": "ACC-20260208-162902-6988abbe8dcfd",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:02\nLocation: Downtown Crossing\nCoordinates: 18.4467387,83.6610429\nMap: https:\/\/www.google.com\/maps?q=18.4467387%2C83.6610429\nWeather: Cloudy, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abbe8e8b6",
+        "accident_id": "ACC-20260208-162902-6988abbe8dcfd",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:02\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4467387%2C83.6610429\nWeather: Cloudy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:02",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc1a5c7f",
+        "accident_id": "ACC-20260208-162905-6988abc1a5897",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:05\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4551544,83.6648555\nMap: https:\/\/www.google.com\/maps?q=18.4551544%2C83.6648555\nWeather: Windy, 27\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc1a6067",
+        "accident_id": "ACC-20260208-162905-6988abc1a5897",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:05\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4551544%2C83.6648555\nWeather: Windy, 27\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc48edf5",
+        "accident_id": "ACC-20260208-162908-6988abc48ea0d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:08\nLocation: Main Highway, Sector 5\nCoordinates: 18.4560789,83.6674901\nMap: https:\/\/www.google.com\/maps?q=18.4560789%2C83.6674901\nWeather: Cloudy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:08",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc48f1dd",
+        "accident_id": "ACC-20260208-162908-6988abc48ea0d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:08\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4560789%2C83.6674901\nWeather: Cloudy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:08",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc78e2e8",
+        "accident_id": "ACC-20260208-162911-6988abc78df00",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:11\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4552765,83.6635716\nMap: https:\/\/www.google.com\/maps?q=18.4552765%2C83.6635716\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc78e6d0",
+        "accident_id": "ACC-20260208-162911-6988abc78df00",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:11\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4552765%2C83.6635716\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc863397",
+        "accident_id": "ACC-20260208-162912-6988abc862bc7",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:12\nLocation: Residential District, Block B\nCoordinates: 18.4562539,83.6670164\nMap: https:\/\/www.google.com\/maps?q=18.4562539%2C83.6670164\nWeather: Foggy, 23\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:12",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc86377f",
+        "accident_id": "ACC-20260208-162912-6988abc862bc7",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:12\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4562539%2C83.6670164\nWeather: Foggy, 23\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:12",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc9787ae",
+        "accident_id": "ACC-20260208-162913-6988abc96d013",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:59:13\nLocation: Downtown Crossing\nCoordinates: 18.4543560,83.6644880\nMap: https:\/\/www.google.com\/maps?q=18.4543560%2C83.6644880\nWeather: Clear, 29\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc978b96",
+        "accident_id": "ACC-20260208-162913-6988abc96d013",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 20:59:13\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4543560%2C83.6644880\nWeather: Clear, 29\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abc978f7e",
+        "accident_id": "ACC-20260208-162913-6988abc96d013",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 20:59:13\nLocation: Downtown Crossing\nCoordinates: 18.4543560,83.6644880\nMap: https:\/\/www.google.com\/maps?q=18.4543560%2C83.6644880\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:13",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abca8eb64",
+        "accident_id": "ACC-20260208-162914-6988abca8e394",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:14\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4521773,83.6610169\nMap: https:\/\/www.google.com\/maps?q=18.4521773%2C83.6610169\nWeather: Windy, 26\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:14",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abca8ef4c",
+        "accident_id": "ACC-20260208-162914-6988abca8e394",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:14\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4521773%2C83.6610169\nWeather: Windy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:14",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abcb63443",
+        "accident_id": "ACC-20260208-162915-6988abcb62c73",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:15\nLocation: Main Highway, Sector 5\nCoordinates: 18.4555658,83.6680692\nMap: https:\/\/www.google.com\/maps?q=18.4555658%2C83.6680692\nWeather: Rainy, 23\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:15",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abcb6382b",
+        "accident_id": "ACC-20260208-162915-6988abcb62c73",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:15\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4555658%2C83.6680692\nWeather: Rainy, 23\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:15",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abd12d25e",
+        "accident_id": "ACC-20260208-162921-6988abd12ce75",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:21\nLocation: Downtown Crossing\nCoordinates: 18.4482944,83.6663250\nMap: https:\/\/www.google.com\/maps?q=18.4482944%2C83.6663250\nWeather: Cloudy, 28\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:21",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abd12d646",
+        "accident_id": "ACC-20260208-162921-6988abd12ce75",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:21\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4482944%2C83.6663250\nWeather: Cloudy, 28\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:21",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abd38e1af",
+        "accident_id": "ACC-20260208-162923-6988abd38ddc7",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:23\nLocation: Main Highway, Sector 5\nCoordinates: 18.4538525,83.6628554\nMap: https:\/\/www.google.com\/maps?q=18.4538525%2C83.6628554\nWeather: Foggy, 29\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:23",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abd38e597",
+        "accident_id": "ACC-20260208-162923-6988abd38ddc7",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:23\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4538525%2C83.6628554\nWeather: Foggy, 29\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:23",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abda6379d",
+        "accident_id": "ACC-20260208-162930-6988abda62fcd",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:30\nLocation: Downtown Crossing\nCoordinates: 18.4490055,83.6594269\nMap: https:\/\/www.google.com\/maps?q=18.4490055%2C83.6594269\nWeather: Rainy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:30",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abda63b85",
+        "accident_id": "ACC-20260208-162930-6988abda62fcd",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:30\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4490055%2C83.6594269\nWeather: Rainy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:30",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abdd2d124",
+        "accident_id": "ACC-20260208-162933-6988abdd2c954",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:33\nLocation: Bridge Approach Road\nCoordinates: 18.4525727,83.6629992\nMap: https:\/\/www.google.com\/maps?q=18.4525727%2C83.6629992\nWeather: Rainy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:33",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abdd2d50c",
+        "accident_id": "ACC-20260208-162933-6988abdd2c954",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:33\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4525727%2C83.6629992\nWeather: Rainy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:33",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abde09705",
+        "accident_id": "ACC-20260208-162934-6988abde0931d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:34\nLocation: Downtown Crossing\nCoordinates: 18.4481117,83.6614761\nMap: https:\/\/www.google.com\/maps?q=18.4481117%2C83.6614761\nWeather: Clear, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:34",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abde09aed",
+        "accident_id": "ACC-20260208-162934-6988abde0931d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:34\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4481117%2C83.6614761\nWeather: Clear, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:34",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abe06b9de",
+        "accident_id": "ACC-20260208-162936-6988abe063124",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:36\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4509400,83.6674355\nMap: https:\/\/www.google.com\/maps?q=18.4509400%2C83.6674355\nWeather: Foggy, 20\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abe06bdc6",
+        "accident_id": "ACC-20260208-162936-6988abe063124",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:36\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4509400%2C83.6674355\nWeather: Foggy, 20\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abe963327",
+        "accident_id": "ACC-20260208-162945-6988abe962f3f",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:45\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4474966,83.6661791\nMap: https:\/\/www.google.com\/maps?q=18.4474966%2C83.6661791\nWeather: Clear, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:45",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abe96370f",
+        "accident_id": "ACC-20260208-162945-6988abe962f3f",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:45\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4474966%2C83.6661791\nWeather: Clear, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:45",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abeb8e70b",
+        "accident_id": "ACC-20260208-162947-6988abeb8df3b",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:47\nLocation: Main Highway, Sector 5\nCoordinates: 18.4473856,83.6643578\nMap: https:\/\/www.google.com\/maps?q=18.4473856%2C83.6643578\nWeather: Foggy, 32\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:47",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abeb8eaf4",
+        "accident_id": "ACC-20260208-162947-6988abeb8df3b",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:47\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4473856%2C83.6643578\nWeather: Foggy, 32\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:47",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abf00933a",
+        "accident_id": "ACC-20260208-162952-6988abf008f52",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 20:59:52\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4545274,83.6650089\nMap: https:\/\/www.google.com\/maps?q=18.4545274%2C83.6650089\nWeather: Cloudy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:52",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abf009722",
+        "accident_id": "ACC-20260208-162952-6988abf008f52",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 20:59:52\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4545274%2C83.6650089\nWeather: Cloudy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:29:52",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abfeeea89",
+        "accident_id": "ACC-20260208-163006-6988abfeee6a1",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:00:06\nLocation: Main Highway, Sector 5\nCoordinates: 18.4535777,83.6621684\nMap: https:\/\/www.google.com\/maps?q=18.4535777%2C83.6621684\nWeather: Cloudy, 24\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:06",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abfeeee71",
+        "accident_id": "ACC-20260208-163006-6988abfeee6a1",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:00:06\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4535777%2C83.6621684\nWeather: Cloudy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:06",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988abfeef259",
+        "accident_id": "ACC-20260208-163006-6988abfeee6a1",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:00:06\nLocation: Main Highway, Sector 5\nCoordinates: 18.4535777,83.6621684\nMap: https:\/\/www.google.com\/maps?q=18.4535777%2C83.6621684\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:06",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac008e3ed",
+        "accident_id": "ACC-20260208-163008-6988ac008e004",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:08\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4470310,83.6680381\nMap: https:\/\/www.google.com\/maps?q=18.4470310%2C83.6680381\nWeather: Windy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:08",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac008e7d5",
+        "accident_id": "ACC-20260208-163008-6988ac008e004",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:08\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4470310%2C83.6680381\nWeather: Windy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:08",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac03a5b9e",
+        "accident_id": "ACC-20260208-163011-6988ac03a53ce",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:11\nLocation: Main Highway, Sector 5\nCoordinates: 18.4561398,83.6630789\nMap: https:\/\/www.google.com\/maps?q=18.4561398%2C83.6630789\nWeather: Windy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac03a5f86",
+        "accident_id": "ACC-20260208-163011-6988ac03a53ce",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:11\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4561398%2C83.6630789\nWeather: Windy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac0fa6234",
+        "accident_id": "ACC-20260208-163023-6988ac0fa5a64",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:23\nLocation: Bridge Approach Road\nCoordinates: 18.4511723,83.6611479\nMap: https:\/\/www.google.com\/maps?q=18.4511723%2C83.6611479\nWeather: Foggy, 20\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:23",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac0fa661c",
+        "accident_id": "ACC-20260208-163023-6988ac0fa5a64",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:23\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4511723%2C83.6611479\nWeather: Foggy, 20\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:23",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac106340e",
+        "accident_id": "ACC-20260208-163024-6988ac1062c3d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:24\nLocation: Residential District, Block B\nCoordinates: 18.4505980,83.6656321\nMap: https:\/\/www.google.com\/maps?q=18.4505980%2C83.6656321\nWeather: Foggy, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:24",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac10637f6",
+        "accident_id": "ACC-20260208-163024-6988ac1062c3d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:24\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4505980%2C83.6656321\nWeather: Foggy, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:24",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1488aa3",
+        "accident_id": "ACC-20260208-163028-6988ac14882d3",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:28\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4529687,83.6643092\nMap: https:\/\/www.google.com\/maps?q=18.4529687%2C83.6643092\nWeather: Cloudy, 27\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:28",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1488e8b",
+        "accident_id": "ACC-20260208-163028-6988ac14882d3",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:28\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4529687%2C83.6643092\nWeather: Cloudy, 27\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:28",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1b8e225",
+        "accident_id": "ACC-20260208-163035-6988ac1b8de3d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:35\nLocation: Residential District, Block B\nCoordinates: 18.4511274,83.6652400\nMap: https:\/\/www.google.com\/maps?q=18.4511274%2C83.6652400\nWeather: Clear, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1b8e60d",
+        "accident_id": "ACC-20260208-163035-6988ac1b8de3d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:35\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4511274%2C83.6652400\nWeather: Clear, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1e9fffd",
+        "accident_id": "ACC-20260208-163038-6988ac1e9f82c",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:00:38\nLocation: Residential District, Block B\nCoordinates: 18.4549748,83.6682015\nMap: https:\/\/www.google.com\/maps?q=18.4549748%2C83.6682015\nWeather: Cloudy, 22\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:38",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1ea03e5",
+        "accident_id": "ACC-20260208-163038-6988ac1e9f82c",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:00:38\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4549748%2C83.6682015\nWeather: Cloudy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:38",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1ea07cd",
+        "accident_id": "ACC-20260208-163038-6988ac1e9f82c",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:00:38\nLocation: Residential District, Block B\nCoordinates: 18.4549748,83.6682015\nMap: https:\/\/www.google.com\/maps?q=18.4549748%2C83.6682015\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:38",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1f62f97",
+        "accident_id": "ACC-20260208-163039-6988ac1f62baf",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:39\nLocation: Main Highway, Sector 5\nCoordinates: 18.4507159,83.6673133\nMap: https:\/\/www.google.com\/maps?q=18.4507159%2C83.6673133\nWeather: Cloudy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:39",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac1f63380",
+        "accident_id": "ACC-20260208-163039-6988ac1f62baf",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:39\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4507159%2C83.6673133\nWeather: Cloudy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:39",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac2aa683c",
+        "accident_id": "ACC-20260208-163050-6988ac2aa606c",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:50\nLocation: Bridge Approach Road\nCoordinates: 18.4552325,83.6625408\nMap: https:\/\/www.google.com\/maps?q=18.4552325%2C83.6625408\nWeather: Clear, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac2aa6c25",
+        "accident_id": "ACC-20260208-163050-6988ac2aa606c",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:50\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4552325%2C83.6625408\nWeather: Clear, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac2c09102",
+        "accident_id": "ACC-20260208-163052-6988ac2c08d1a",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:52\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4465544,83.6686819\nMap: https:\/\/www.google.com\/maps?q=18.4465544%2C83.6686819\nWeather: Cloudy, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:52",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac2c094ea",
+        "accident_id": "ACC-20260208-163052-6988ac2c08d1a",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:52\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4465544%2C83.6686819\nWeather: Cloudy, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:52",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac30a5ddc",
+        "accident_id": "ACC-20260208-163056-6988ac30a560b",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:00:56\nLocation: Residential District, Block B\nCoordinates: 18.4469114,83.6657147\nMap: https:\/\/www.google.com\/maps?q=18.4469114%2C83.6657147\nWeather: Rainy, 26\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:56",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac30a61c4",
+        "accident_id": "ACC-20260208-163056-6988ac30a560b",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:00:56\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4469114%2C83.6657147\nWeather: Rainy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:30:56",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac398b9f8",
+        "accident_id": "ACC-20260208-163105-6988ac398b228",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:05\nLocation: Residential District, Block B\nCoordinates: 18.4510617,83.6640725\nMap: https:\/\/www.google.com\/maps?q=18.4510617%2C83.6640725\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac398bde0",
+        "accident_id": "ACC-20260208-163105-6988ac398b228",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:05\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4510617%2C83.6640725\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:05",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac3f8e648",
+        "accident_id": "ACC-20260208-163111-6988ac3f8de78",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:11\nLocation: Bridge Approach Road\nCoordinates: 18.4487677,83.6661013\nMap: https:\/\/www.google.com\/maps?q=18.4487677%2C83.6661013\nWeather: Rainy, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac3f8ea30",
+        "accident_id": "ACC-20260208-163111-6988ac3f8de78",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:11\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4487677%2C83.6661013\nWeather: Rainy, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:11",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac45a628d",
+        "accident_id": "ACC-20260208-163117-6988ac45a5abd",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:17\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4494512,83.6637298\nMap: https:\/\/www.google.com\/maps?q=18.4494512%2C83.6637298\nWeather: Cloudy, 21\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:17",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac45a6675",
+        "accident_id": "ACC-20260208-163117-6988ac45a5abd",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:17\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4494512%2C83.6637298\nWeather: Cloudy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:17",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac4663c36",
+        "accident_id": "ACC-20260208-163118-6988ac4663466",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:18\nLocation: Downtown Crossing\nCoordinates: 18.4484641,83.6678066\nMap: https:\/\/www.google.com\/maps?q=18.4484641%2C83.6678066\nWeather: Windy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:18",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac466401e",
+        "accident_id": "ACC-20260208-163118-6988ac4663466",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:18\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4484641%2C83.6678066\nWeather: Windy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:18",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac4f2cb5c",
+        "accident_id": "ACC-20260208-163127-6988ac4f2c38c",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:27\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4516413,83.6622036\nMap: https:\/\/www.google.com\/maps?q=18.4516413%2C83.6622036\nWeather: Windy, 22\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac4f2cf44",
+        "accident_id": "ACC-20260208-163127-6988ac4f2c38c",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:27\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4516413%2C83.6622036\nWeather: Windy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac4f63281",
+        "accident_id": "ACC-20260208-163127-6988ac4f62ab1",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:27\nLocation: Bridge Approach Road\nCoordinates: 18.4517514,83.6611992\nMap: https:\/\/www.google.com\/maps?q=18.4517514%2C83.6611992\nWeather: Clear, 26\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac4f63669",
+        "accident_id": "ACC-20260208-163127-6988ac4f62ab1",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:27\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4517514%2C83.6611992\nWeather: Clear, 26\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac51a5d6b",
+        "accident_id": "ACC-20260208-163129-6988ac51a559b",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:29\nLocation: Main Highway, Sector 5\nCoordinates: 18.4465734,83.6686521\nMap: https:\/\/www.google.com\/maps?q=18.4465734%2C83.6686521\nWeather: Foggy, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:29",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac51a6153",
+        "accident_id": "ACC-20260208-163129-6988ac51a559b",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:29\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4465734%2C83.6686521\nWeather: Foggy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:29",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac522c820",
+        "accident_id": "ACC-20260208-163130-6988ac522c050",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:30\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4506154,83.6661427\nMap: https:\/\/www.google.com\/maps?q=18.4506154%2C83.6661427\nWeather: Clear, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:30",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac522cc08",
+        "accident_id": "ACC-20260208-163130-6988ac522c050",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:30\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4506154%2C83.6661427\nWeather: Clear, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:30",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac53095d1",
+        "accident_id": "ACC-20260208-163131-6988ac5308e01",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:31\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4521742,83.6617791\nMap: https:\/\/www.google.com\/maps?q=18.4521742%2C83.6617791\nWeather: Foggy, 33\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:31",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac53099b9",
+        "accident_id": "ACC-20260208-163131-6988ac5308e01",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:31\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4521742%2C83.6617791\nWeather: Foggy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:31",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac54efdc0",
+        "accident_id": "ACC-20260208-163132-6988ac54ef9d8",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:01:32\nLocation: Main Highway, Sector 5\nCoordinates: 18.4537999,83.6642166\nMap: https:\/\/www.google.com\/maps?q=18.4537999%2C83.6642166\nWeather: Clear, 32\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:32",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac54f01a8",
+        "accident_id": "ACC-20260208-163132-6988ac54ef9d8",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:01:32\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4537999%2C83.6642166\nWeather: Clear, 32\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:32",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac54f0590",
+        "accident_id": "ACC-20260208-163132-6988ac54ef9d8",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:01:32\nLocation: Main Highway, Sector 5\nCoordinates: 18.4537999,83.6642166\nMap: https:\/\/www.google.com\/maps?q=18.4537999%2C83.6642166\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:32",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac578a93c",
+        "accident_id": "ACC-20260208-163135-6988ac578a554",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:01:35\nLocation: Main Highway, Sector 5\nCoordinates: 18.4478460,83.6669791\nMap: https:\/\/www.google.com\/maps?q=18.4478460%2C83.6669791\nWeather: Rainy, 34\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac578ad24",
+        "accident_id": "ACC-20260208-163135-6988ac578a554",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:01:35\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4478460%2C83.6669791\nWeather: Rainy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:35",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac582c977",
+        "accident_id": "ACC-20260208-163136-6988ac582c58f",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:36\nLocation: Main Highway, Sector 5\nCoordinates: 18.4517882,83.6668185\nMap: https:\/\/www.google.com\/maps?q=18.4517882%2C83.6668185\nWeather: Foggy, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac582cd5f",
+        "accident_id": "ACC-20260208-163136-6988ac582c58f",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:36\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4517882%2C83.6668185\nWeather: Foggy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac5872e87",
+        "accident_id": "ACC-20260208-163136-6988ac58726b7",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MEDIUM\nTime: 2026-02-08 21:01:36\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4559374,83.6657354\nMap: https:\/\/www.google.com\/maps?q=18.4559374%2C83.6657354\nWeather: Cloudy, 22\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac587326f",
+        "accident_id": "ACC-20260208-163136-6988ac58726b7",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MEDIUM\nDetected: 2026-02-08 21:01:36\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4559374%2C83.6657354\nWeather: Cloudy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:36",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac5bf3601",
+        "accident_id": "ACC-20260208-163139-6988ac5bf2e31",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:01:39\nLocation: Downtown Crossing\nCoordinates: 18.4532762,83.6662381\nMap: https:\/\/www.google.com\/maps?q=18.4532762%2C83.6662381\nWeather: Rainy, 30\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:39",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac5bf39e9",
+        "accident_id": "ACC-20260208-163139-6988ac5bf2e31",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:01:39\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4532762%2C83.6662381\nWeather: Rainy, 30\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:39",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac5bf3dd1",
+        "accident_id": "ACC-20260208-163139-6988ac5bf2e31",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:01:39\nLocation: Downtown Crossing\nCoordinates: 18.4532762,83.6662381\nMap: https:\/\/www.google.com\/maps?q=18.4532762%2C83.6662381\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:39",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac5c0d654",
+        "accident_id": "ACC-20260208-163140-6988ac5c0ca9c",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:40\nLocation: Residential District, Block B\nCoordinates: 18.4535908,83.6627278\nMap: https:\/\/www.google.com\/maps?q=18.4535908%2C83.6627278\nWeather: Rainy, 29\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac5c0da3d",
+        "accident_id": "ACC-20260208-163140-6988ac5c0ca9c",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:40\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4535908%2C83.6627278\nWeather: Rainy, 29\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac60937e1",
+        "accident_id": "ACC-20260208-163144-6988ac608da1f",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:44\nLocation: Residential District, Block B\nCoordinates: 18.4498901,83.6607908\nMap: https:\/\/www.google.com\/maps?q=18.4498901%2C83.6607908\nWeather: Rainy, 23\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac6093bc9",
+        "accident_id": "ACC-20260208-163144-6988ac608da1f",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:44\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4498901%2C83.6607908\nWeather: Rainy, 23\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac66a69ec",
+        "accident_id": "ACC-20260208-163150-6988ac66a6604",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:50\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4479956,83.6674937\nMap: https:\/\/www.google.com\/maps?q=18.4479956%2C83.6674937\nWeather: Windy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac66a6dd4",
+        "accident_id": "ACC-20260208-163150-6988ac66a6604",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:50\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4479956%2C83.6674937\nWeather: Windy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:50",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac67633f6",
+        "accident_id": "ACC-20260208-163151-6988ac6762c26",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:51\nLocation: Bridge Approach Road\nCoordinates: 18.4472864,83.6594606\nMap: https:\/\/www.google.com\/maps?q=18.4472864%2C83.6594606\nWeather: Cloudy, 34\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:51",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac67637de",
+        "accident_id": "ACC-20260208-163151-6988ac6762c26",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:51\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4472864%2C83.6594606\nWeather: Cloudy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:51",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac6b0aace",
+        "accident_id": "ACC-20260208-163155-6988ac6b0a6e6",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:01:55\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4527439,83.6589790\nMap: https:\/\/www.google.com\/maps?q=18.4527439%2C83.6589790\nWeather: Rainy, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:55",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac6b0aeb6",
+        "accident_id": "ACC-20260208-163155-6988ac6b0a6e6",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:01:55\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4527439%2C83.6589790\nWeather: Rainy, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:31:55",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac7364644",
+        "accident_id": "ACC-20260208-163203-6988ac7363e74",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:03\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4527593,83.6686841\nMap: https:\/\/www.google.com\/maps?q=18.4527593%2C83.6686841\nWeather: Windy, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:03",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac7364a2c",
+        "accident_id": "ACC-20260208-163203-6988ac7363e74",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:03\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4527593%2C83.6686841\nWeather: Windy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:03",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac81a6ff5",
+        "accident_id": "ACC-20260208-163217-6988ac81a6825",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:17\nLocation: Residential District, Block B\nCoordinates: 18.4471514,83.6624769\nMap: https:\/\/www.google.com\/maps?q=18.4471514%2C83.6624769\nWeather: Rainy, 29\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:17",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac81a73dd",
+        "accident_id": "ACC-20260208-163217-6988ac81a6825",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:17\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4471514%2C83.6624769\nWeather: Rainy, 29\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:17",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8389ba0",
+        "accident_id": "ACC-20260208-163219-6988ac83893d0",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:19\nLocation: Main Highway, Sector 5\nCoordinates: 18.4465545,83.6640539\nMap: https:\/\/www.google.com\/maps?q=18.4465545%2C83.6640539\nWeather: Rainy, 32\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:19",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8389f88",
+        "accident_id": "ACC-20260208-163219-6988ac83893d0",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:02:19\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4465545%2C83.6640539\nWeather: Rainy, 32\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:19",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac838a370",
+        "accident_id": "ACC-20260208-163219-6988ac83893d0",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:19\nLocation: Main Highway, Sector 5\nCoordinates: 18.4465545,83.6640539\nMap: https:\/\/www.google.com\/maps?q=18.4465545%2C83.6640539\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:19",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8aa5a87",
+        "accident_id": "ACC-20260208-163226-6988ac8aa569f",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:26\nLocation: Main Highway, Sector 5\nCoordinates: 18.4505374,83.6652547\nMap: https:\/\/www.google.com\/maps?q=18.4505374%2C83.6652547\nWeather: Rainy, 25\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:26",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8aa5e6f",
+        "accident_id": "ACC-20260208-163226-6988ac8aa569f",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:26\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4505374%2C83.6652547\nWeather: Rainy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:26",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8ad8713",
+        "accident_id": "ACC-20260208-163226-6988ac8ad7f43",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:26\nLocation: Main Highway, Sector 5\nCoordinates: 18.4497517,83.6596958\nMap: https:\/\/www.google.com\/maps?q=18.4497517%2C83.6596958\nWeather: Foggy, 25\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:26",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8ad8afb",
+        "accident_id": "ACC-20260208-163226-6988ac8ad7f43",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:02:26\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4497517%2C83.6596958\nWeather: Foggy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:26",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8ad8ee3",
+        "accident_id": "ACC-20260208-163226-6988ac8ad7f43",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:26\nLocation: Main Highway, Sector 5\nCoordinates: 18.4497517,83.6596958\nMap: https:\/\/www.google.com\/maps?q=18.4497517%2C83.6596958\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:26",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8b618d8",
+        "accident_id": "ACC-20260208-163227-6988ac8b614f0",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:27\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4477215,83.6613388\nMap: https:\/\/www.google.com\/maps?q=18.4477215%2C83.6613388\nWeather: Foggy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8b61cc0",
+        "accident_id": "ACC-20260208-163227-6988ac8b614f0",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:27\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4477215%2C83.6613388\nWeather: Foggy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:27",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8c09abd",
+        "accident_id": "ACC-20260208-163228-6988ac8c092ed",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:28\nLocation: Main Highway, Sector 5\nCoordinates: 18.4513157,83.6661692\nMap: https:\/\/www.google.com\/maps?q=18.4513157%2C83.6661692\nWeather: Foggy, 34\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:28",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac8c09ea5",
+        "accident_id": "ACC-20260208-163228-6988ac8c092ed",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:28\nLocation: Main Highway, Sector 5\nMap: https:\/\/www.google.com\/maps?q=18.4513157%2C83.6661692\nWeather: Foggy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:28",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9163588",
+        "accident_id": "ACC-20260208-163233-6988ac91631a0",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:33\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4499814,83.6591146\nMap: https:\/\/www.google.com\/maps?q=18.4499814%2C83.6591146\nWeather: Cloudy, 31\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:33",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9163970",
+        "accident_id": "ACC-20260208-163233-6988ac91631a0",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:33\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4499814%2C83.6591146\nWeather: Cloudy, 31\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:33",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac96a611e",
+        "accident_id": "ACC-20260208-163238-6988ac96a594e",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:38\nLocation: Residential District, Block B\nCoordinates: 18.4516550,83.6596770\nMap: https:\/\/www.google.com\/maps?q=18.4516550%2C83.6596770\nWeather: Rainy, 34\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:38",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac96a6506",
+        "accident_id": "ACC-20260208-163238-6988ac96a594e",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:38\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4516550%2C83.6596770\nWeather: Rainy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:38",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9811685",
+        "accident_id": "ACC-20260208-163240-6988ac981129d",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nCoordinates: 18.4524446,83.6622195\nMap: https:\/\/www.google.com\/maps?q=18.4524446%2C83.6622195\nWeather: Cloudy, 20\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9811a6d",
+        "accident_id": "ACC-20260208-163240-6988ac981129d",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4524446%2C83.6622195\nWeather: Cloudy, 20\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9818f9f",
+        "accident_id": "ACC-20260208-163240-6988ac98187cf",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4486314,83.6676399\nMap: https:\/\/www.google.com\/maps?q=18.4486314%2C83.6676399\nWeather: Cloudy, 33\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9819387",
+        "accident_id": "ACC-20260208-163240-6988ac98187cf",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4486314%2C83.6676399\nWeather: Cloudy, 33\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac982c053",
+        "accident_id": "ACC-20260208-163240-6988ac982b883",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Residential District, Block B\nCoordinates: 18.4533938,83.6677810\nMap: https:\/\/www.google.com\/maps?q=18.4533938%2C83.6677810\nWeather: Cloudy, 21\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac982c43b",
+        "accident_id": "ACC-20260208-163240-6988ac982b883",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Residential District, Block B\nMap: https:\/\/www.google.com\/maps?q=18.4533938%2C83.6677810\nWeather: Cloudy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac98306a4",
+        "accident_id": "ACC-20260208-163240-6988ac982fed4",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nCoordinates: 18.4549353,83.6593892\nMap: https:\/\/www.google.com\/maps?q=18.4549353%2C83.6593892\nWeather: Clear, 34\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9830a8d",
+        "accident_id": "ACC-20260208-163240-6988ac982fed4",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4549353%2C83.6593892\nWeather: Clear, 34\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac985027c",
+        "accident_id": "ACC-20260208-163240-6988ac984faac",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nCoordinates: 18.4527845,83.6627954\nMap: https:\/\/www.google.com\/maps?q=18.4527845%2C83.6627954\nWeather: Windy, 21\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9850664",
+        "accident_id": "ACC-20260208-163240-6988ac984faac",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4527845%2C83.6627954\nWeather: Windy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac98525a4",
+        "accident_id": "ACC-20260208-163240-6988ac9851dd4",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nCoordinates: 18.4486516,83.6592652\nMap: https:\/\/www.google.com\/maps?q=18.4486516%2C83.6592652\nWeather: Foggy, 20\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac985298c",
+        "accident_id": "ACC-20260208-163240-6988ac9851dd4",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4486516%2C83.6592652\nWeather: Foggy, 20\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac987294c",
+        "accident_id": "ACC-20260208-163240-6988ac9871d94",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4471127,83.6621994\nMap: https:\/\/www.google.com\/maps?q=18.4471127%2C83.6621994\nWeather: Cloudy, 24\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9872d34",
+        "accident_id": "ACC-20260208-163240-6988ac9871d94",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4471127%2C83.6621994\nWeather: Cloudy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9875c15",
+        "accident_id": "ACC-20260208-163240-6988ac9875445",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:40\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4468221,83.6665022\nMap: https:\/\/www.google.com\/maps?q=18.4468221%2C83.6665022\nWeather: Cloudy, 34\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9875ffd",
+        "accident_id": "ACC-20260208-163240-6988ac9875445",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:40\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4468221%2C83.6665022\nWeather: Cloudy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:40",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9931296",
+        "accident_id": "ACC-20260208-163241-6988ac9930ac6",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nCoordinates: 18.4479803,83.6622318\nMap: https:\/\/www.google.com\/maps?q=18.4479803%2C83.6622318\nWeather: Foggy, 25\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac993167e",
+        "accident_id": "ACC-20260208-163241-6988ac9930ac6",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4479803%2C83.6622318\nWeather: Foggy, 25\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9935ccf",
+        "accident_id": "ACC-20260208-163241-6988ac99354ff",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nCoordinates: 18.4503730,83.6683248\nMap: https:\/\/www.google.com\/maps?q=18.4503730%2C83.6683248\nWeather: Foggy, 29\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac99360b7",
+        "accident_id": "ACC-20260208-163241-6988ac99354ff",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4503730%2C83.6683248\nWeather: Foggy, 29\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac994e375",
+        "accident_id": "ACC-20260208-163241-6988ac994d7bc",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Bridge Approach Road\nCoordinates: 18.4545292,83.6611586\nMap: https:\/\/www.google.com\/maps?q=18.4545292%2C83.6611586\nWeather: Windy, 30\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac994e75d",
+        "accident_id": "ACC-20260208-163241-6988ac994d7bc",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4545292%2C83.6611586\nWeather: Windy, 30\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9953966",
+        "accident_id": "ACC-20260208-163241-6988ac9953196",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Bridge Approach Road\nCoordinates: 18.4469863,83.6667351\nMap: https:\/\/www.google.com\/maps?q=18.4469863%2C83.6667351\nWeather: Foggy, 21\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9953d4e",
+        "accident_id": "ACC-20260208-163241-6988ac9953196",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4469863%2C83.6667351\nWeather: Foggy, 21\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9976036",
+        "accident_id": "ACC-20260208-163241-6988ac9975866",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Bridge Approach Road\nCoordinates: 18.4486569,83.6604003\nMap: https:\/\/www.google.com\/maps?q=18.4486569%2C83.6604003\nWeather: Cloudy, 20\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac997641e",
+        "accident_id": "ACC-20260208-163241-6988ac9975866",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4486569%2C83.6604003\nWeather: Cloudy, 20\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac997b627",
+        "accident_id": "ACC-20260208-163241-6988ac997ae57",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nCoordinates: 18.4552626,83.6594850\nMap: https:\/\/www.google.com\/maps?q=18.4552626%2C83.6594850\nWeather: Cloudy, 26\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac997ba0f",
+        "accident_id": "ACC-20260208-163241-6988ac997ae57",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4552626%2C83.6594850\nWeather: Cloudy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9998ed6",
+        "accident_id": "ACC-20260208-163241-6988ac9998706",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nCoordinates: 18.4487072,83.6614819\nMap: https:\/\/www.google.com\/maps?q=18.4487072%2C83.6614819\nWeather: Cloudy, 34\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac99992be",
+        "accident_id": "ACC-20260208-163241-6988ac9998706",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4487072%2C83.6614819\nWeather: Cloudy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac999bdb7",
+        "accident_id": "ACC-20260208-163241-6988ac999b5e7",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: MINOR\nTime: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nCoordinates: 18.4507210,83.6670769\nMap: https:\/\/www.google.com\/maps?q=18.4507210%2C83.6670769\nWeather: Cloudy, 26\u00b0C\nRespond immediately.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac999c19f",
+        "accident_id": "ACC-20260208-163241-6988ac999b5e7",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: MINOR\nDetected: 2026-02-08 21:02:41\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4507210%2C83.6670769\nWeather: Cloudy, 26\u00b0C\nPrepare emergency response.",
+        "priority": "medium",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:41",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9ae26e9",
+        "accident_id": "ACC-20260208-163242-6988ac9ae1f18",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:42\nLocation: Downtown Crossing\nCoordinates: 18.4482785,83.6663632\nMap: https:\/\/www.google.com\/maps?q=18.4482785%2C83.6663632\nWeather: Foggy, 22\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:42",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9ae2ad1",
+        "accident_id": "ACC-20260208-163242-6988ac9ae1f18",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:02:42\nLocation: Downtown Crossing\nMap: https:\/\/www.google.com\/maps?q=18.4482785%2C83.6663632\nWeather: Foggy, 22\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:42",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9ae2eb9",
+        "accident_id": "ACC-20260208-163242-6988ac9ae1f18",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:42\nLocation: Downtown Crossing\nCoordinates: 18.4482785,83.6663632\nMap: https:\/\/www.google.com\/maps?q=18.4482785%2C83.6663632\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:42",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9b151ca",
+        "accident_id": "ACC-20260208-163243-6988ac9b14611",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:43\nLocation: Bridge Approach Road\nCoordinates: 18.4530387,83.6649201\nMap: https:\/\/www.google.com\/maps?q=18.4530387%2C83.6649201\nWeather: Clear, 31\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:43",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9b155b2",
+        "accident_id": "ACC-20260208-163243-6988ac9b14611",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:02:43\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4530387%2C83.6649201\nWeather: Clear, 31\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:43",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9b1599a",
+        "accident_id": "ACC-20260208-163243-6988ac9b14611",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:43\nLocation: Bridge Approach Road\nCoordinates: 18.4530387,83.6649201\nMap: https:\/\/www.google.com\/maps?q=18.4530387%2C83.6649201\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:43",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9b18492",
+        "accident_id": "ACC-20260208-163243-6988ac9b17cc2",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:43\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4464342,83.6674086\nMap: https:\/\/www.google.com\/maps?q=18.4464342%2C83.6674086\nWeather: Windy, 34\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:43",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9b1887a",
+        "accident_id": "ACC-20260208-163243-6988ac9b17cc2",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:02:43\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4464342%2C83.6674086\nWeather: Windy, 34\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:43",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9b18c63",
+        "accident_id": "ACC-20260208-163243-6988ac9b17cc2",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:43\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4464342,83.6674086\nMap: https:\/\/www.google.com\/maps?q=18.4464342%2C83.6674086\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:43",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9c5e20c",
+        "accident_id": "ACC-20260208-163244-6988ac9c5d654",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:44\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4533573,83.6623835\nMap: https:\/\/www.google.com\/maps?q=18.4533573%2C83.6623835\nWeather: Foggy, 30\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9c5e5f4",
+        "accident_id": "ACC-20260208-163244-6988ac9c5d654",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:44\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4533573%2C83.6623835\nWeather: Foggy, 30\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9c62475",
+        "accident_id": "ACC-20260208-163244-6988ac9c61ca5",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:44\nLocation: Bridge Approach Road\nCoordinates: 18.4527953,83.6590542\nMap: https:\/\/www.google.com\/maps?q=18.4527953%2C83.6590542\nWeather: Clear, 20\u00b0C\nRespond immediately.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9c6285d",
+        "accident_id": "ACC-20260208-163244-6988ac9c61ca5",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: CRITICAL\nDetected: 2026-02-08 21:02:44\nLocation: Bridge Approach Road\nMap: https:\/\/www.google.com\/maps?q=18.4527953%2C83.6590542\nWeather: Clear, 20\u00b0C\nPrepare emergency response.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9c62c45",
+        "accident_id": "ACC-20260208-163244-6988ac9c61ca5",
+        "service": "emergency_services",
+        "message": "\ud83d\udea8\ud83d\ude91\ud83d\ude93 CRITICAL ACCIDENT MULTI-AGENCY ALERT\nSeverity: CRITICAL\nTime: 2026-02-08 21:02:44\nLocation: Bridge Approach Road\nCoordinates: 18.4527953,83.6590542\nMap: https:\/\/www.google.com\/maps?q=18.4527953%2C83.6590542\nAll emergency services required.",
+        "priority": "highest",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:44",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9dcf2f8",
+        "accident_id": "ACC-20260208-163245-6988ac9dceb28",
+        "service": "police",
+        "message": "\ud83d\udea8 ACCIDENT ALERT\nSeverity: SERIOUS\nTime: 2026-02-08 21:02:45\nLocation: Industrial Area, Zone 3\nCoordinates: 18.4470805,83.6653303\nMap: https:\/\/www.google.com\/maps?q=18.4470805%2C83.6653303\nWeather: Cloudy, 24\u00b0C\nRespond immediately.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:45",
+        "method": "sms_api"
+    },
+    {
+        "id": "ALERT-6988ac9dcf6e0",
+        "accident_id": "ACC-20260208-163245-6988ac9dceb28",
+        "service": "hospital",
+        "message": "\ud83c\udfe5 EMERGENCY MEDICAL ALERT\nAccident Severity: SERIOUS\nDetected: 2026-02-08 21:02:45\nLocation: Industrial Area, Zone 3\nMap: https:\/\/www.google.com\/maps?q=18.4470805%2C83.6653303\nWeather: Cloudy, 24\u00b0C\nPrepare emergency response.",
+        "priority": "high",
+        "status": "sent",
+        "sent_at": "2026-02-08 16:32:45",
+        "method": "sms_api"
+    }
+]i"
+    }
+]
